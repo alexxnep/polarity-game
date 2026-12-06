@@ -52,6 +52,21 @@ The project is still evolving. Its current version is a playable foundation, not
 
 ----------
 
+### Splash
+![Splash](assets/screenshots/01-splash-en.png)
+
+### Course
+![Course](assets/screenshots/03-course-en.png)
+
+### Religions
+![Religions](assets/screenshots/05-religions-en.png)
+
+### NATO-council
+![NATO-council](assets/screenshots/06-nato-council-en.png)
+
+### "Optics" mode — an anthology
+![Optic-mode](assets/screenshots/07-analytic-reader-en.png)
+
 **Ру-версия**
 
 _«Полярность» — браузерная геополитическая гранд-стратегия и политический симулятор. Игровая модель начинается 1 января 1999 года и рассчитана на исторический горизонт до 2040 года. Игрок управляет государством, принимает внутриполитические и экономические решения, выстраивает дипломатические отношения и действует в меняющейся международной системе._
