@@ -5,7 +5,7 @@ January 1, 1999 → 2040. Browser-based, English and Russian.
 
 **[▶ Play in the browser](https://alexxnep.github.io/polarity-game/)** · [Wiki](https://github.com/alexxnep/polarity-game/wiki) · [Discussions](https://github.com/alexxnep/polarity-game/discussions) · [Report a bug](https://github.com/alexxnep/polarity-game/issues/new/choose) · [Русская версия ↓](#полярность)
 
-![Polarity — title screen](assets/screenshots/01-splash-en.webp)
+![Polarity — title screen](assets/screenshots/01-splash-en.png)
 
 ## What it is
 
