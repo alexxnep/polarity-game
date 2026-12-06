@@ -1,88 +1,130 @@
-# Polarity
+# Polarity · Полярность
 
-"Polarity" is a browser-based geopolitical grand strategy game and political simulator. The game model begins on January 1, 1999, and is designed for a historical horizon up to 2040. The player controls a state, makes domestic political and economic decisions, builds diplomatic relations, and acts within a changing international system.
+**A single-player geopolitical sandbox where you govern a state in words, and the world answers back.**
+January 1, 1999 → 2040. Browser-based, English and Russian.
 
-The game features a world map, states and regions, political institutions, economy, diplomacy, international organizations, military security, technological development, and events. A separate "Optics" mode (academic optics) offers to examine game situations through the concepts and theories of political science, international relations, sociology, and other related humanities disciplines.
+**[▶ Play in the browser](https://alexxnep.github.io/polarity-game/)** · [Wiki](https://github.com/alexxnep/polarity-game/wiki) · [Discussions](https://github.com/alexxnep/polarity-game/discussions) · [Report a bug](https://github.com/alexxnep/polarity-game/issues/new/choose) · [Русская версия ↓](#полярность)
 
-> This is an original political simulator, not a forecast and not a tool for making real government decisions. Game parameters and scenario assumptions are part of the model.
+![Polarity — title screen](assets/screenshots/01-splash-en.webp)
 
-## Saves and Settings
+## What it is
 
-Game saves and settings are stored locally in the user's browser. They are not automatically synchronized between devices and browsers. Clearing site or browser data may result in the loss of local saves.
+You play a government, not a leader. Orders, diplomatic notes, public statements and instructions to ambassadors are written as text; a chancellery shows how it understood them, and the turn resolves against a world of states, alliances, markets, media and your own society, each acting on its own interests and partial knowledge.
 
-The game provides the ability to connect external AI providers. Such a function may require the user's own API key and access to the corresponding service. Do not publish API keys in Issues, discussions, screenshots, or other public materials. The key entered into the game is stored in the browser's local storage; when using a provider, requests and the key are transmitted to the selected API service. Data processing terms are determined by that service.
+Two layers keep the game honest. The **registry** — territory, economy, armed forces, treaties, parliaments, influence, legitimacy — is plain deterministic code, and it is the only source of truth. A **language model**, if you connect one, interprets your orders and voices other actors, but it can only *propose* changes; the engine checks them against time, resources, state capacity and the rules of each institution before anything happens. Declaring that you take France starts a campaign whose outcome is computed, not narrated.
 
-## Version
+The world resists along four axes: time (reforms and ratifications take turns), state capacity (only a few major undertakings at once), uncertainty (wars, votes and elections are probabilistic) and incomplete knowledge (reports can be late, biased or false).
 
-Current published build: 1.2 (a map of future fixes/updates already exists. 1.2 is actually still a somewhat raw version in certain aspects, but the game can already be playtested).
+- 7 great powers and 13 regional powers with their own courses and goals; any other country is playable without a course.
+- A stylised atlas with 1,351 regions and modes for relations, influence, alliances, trade, resources, peoples and migration, religions, military situation and hotspots.
+- Domestic politics with parliaments, laws, budget, security measures and national movements; defence, war and nuclear policy.
+- The UN General Assembly and Security Council, the EU Council, the North Atlantic Council, CIS and SCO councils, norms and conventions; treaties and alliances you can draft yourself.
+- A technology frontier through 2040 (milestones after 2024 are a forecast).
+- **Analytical game** — the same match read through political science, IR and sociology: regime types, effective number of parties, polarity, a reader of concepts, schools and cases.
+- At the 2040 horizon, *the judgement of history*; after it you can stay in the world.
 
-## Contents of the Public Repository
+## How to play
 
-- `index.html` — self-contained browser build of the game.
-- `README.md` — project description and launch instructions.
-- `RIGHTS.md` — terms of use for the project's copyrighted materials.
-- `THIRD_PARTY_NOTICES.md` — information about third-party libraries and fonts.
-- `SHA256SUMS.txt` — checksum of the published build.
+**Online.** Open the [browser version](https://alexxnep.github.io/polarity-game/). Desktop browser, 1440×900 or larger recommended.
 
-The source code and build tools are intentionally not included in this repository.
+**Offline.** Download `index.html` from the [latest release](https://github.com/alexxnep/polarity-game/releases/latest) (or from this repository) and open it from disk. The build is self-contained: data, map, libraries and fonts are inside the file, and it makes no network requests unless you connect a model.
+
+**Language model (optional, recommended).** Without a model, the map, the sheets and the turn cycle work, and many actions launched from the sheets carry a ready interpretation. Free-text orders, the Direct line and the written voice of the world need a model. Open *Settings → Model* and enter any OpenAI-compatible endpoint, model name and key — OpenRouter, DeepSeek, OpenAI, or a local LM Studio / Ollama server. Step-by-step instructions: [Wiki → Connecting a model](https://github.com/alexxnep/polarity-game/wiki/Connecting-a-Model).
+
+## Saves, keys and privacy
+
+Saves and settings live in your browser's local storage. They do not sync between browsers or devices, and clearing site data deletes them — use *Saves → export to file* for anything you want to keep.
+
+An API key you enter is stored in the same local storage and is sent only to the provider you configured, together with the game's requests; that provider's terms apply. In build 1.2 exported save files also include the key, so clear it before sharing a save. Never post keys in issues, discussions or screenshots. See [SECURITY.md](SECURITY.md).
+
+## Status
+
+Current build: **1.2** (December 2026). Playable from start to 2040, still rough in places; known issues and plans are tracked in [Issues](https://github.com/alexxnep/polarity-game/issues). Changes by version: [CHANGELOG.md](CHANGELOG.md). Verify a download against [SHA256SUMS.txt](SHA256SUMS.txt).
+
+This repository publishes the playable build and documentation; source code and build tools are not included.
+
+## About the project
+
+Polarity is also an experiment in turning theory into something you can act within. Concepts such as orders of justification (Boltanski and Thévenot), imagined communities (Anderson), actor-networks (Latour) or the distribution of the sensible (Rancière) are used only where they change a calculation in the game — the reception of an argument, the cost of breaking a public promise, the slow drift of a national narrative. The Analytical game then lets you read the same situation through competing frameworks.
+
+It is a designed model, not a forecast and not a decision-support tool. Parameters and scenario assumptions are part of the design, and figures marked as estimates in the game are open to correction — see [Wiki → Historical data and accuracy](https://github.com/alexxnep/polarity-game/wiki/Historical-Data-and-Accuracy).
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Choosing a power](assets/screenshots/02-powers-en.webp) | ![Course and goals](assets/screenshots/03-course-en.webp) |
+| Choosing a power | Course and goals |
+| ![Domestic policy and a country dossier](assets/screenshots/04-politics-dossier-en.webp) | ![Religions map mode](assets/screenshots/05-religions-en.webp) |
+| Domestic policy and a dossier | Religions map mode |
+| ![North Atlantic Council](assets/screenshots/06-nato-council-en.webp) | ![Analytical game reader](assets/screenshots/07-analytic-reader-en.webp) |
+| North Atlantic Council | Analytical game: the reader |
 
 ## Feedback
 
-Use the Issues section of this repository to report bugs and make suggestions. Do not attach API keys, personal data, or private game saves to messages.
+- **Bugs, data errors, translation issues** → [Issues](https://github.com/alexxnep/polarity-game/issues/new/choose) (forms guide you through what to include).
+- **Ideas, questions, after-action reports, theory talk** → [Discussions](https://github.com/alexxnep/polarity-game/discussions).
+- **Security problems** → privately, as described in [SECURITY.md](SECURITY.md).
 
-## Licensing
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before posting. Do not attach API keys, personal data or save files with personal notes.
 
-The terms of use for the original materials of "Polarity" are set out in [`RIGHTS.md`](./RIGHTS.md). Third-party components are governed by their own licenses listed in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
+## Rights
 
-----------
+Original materials of Polarity are not open source; personal play is permitted, other uses need permission — see [RIGHTS.md](RIGHTS.md). Third-party components keep their own licences: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Hmm, some more important thoughts...
+---
 
-Polarity is being developed not only as a geopolitical strategy game, but also as an experimental interactive environment for exploring political processes through the concepts and analytical frameworks of the social sciences.
+## Полярность
 
-A central idea behind the project is to connect abstract theoretical concepts with concrete simulated situations. The game provides an environment in which users can make political and economic decisions, observe their consequences within the model, and examine the resulting situations through different analytical perspectives.
+**Геополитическая песочница для одного игрока: вы управляете государством словами, мир отвечает.**
+С 1 января 1999 года до 2040-го. В браузере, на русском и английском.
 
-The **"Optics"** mode is a key part of this approach. It is designed to introduce concepts and theoretical approaches from political science, international relations, sociology, political economy, and related disciplines as tools for interpreting the events and processes represented in the game.
+**[▶ Играть в браузере](https://alexxnep.github.io/polarity-game/)** · [Вики](https://github.com/alexxnep/polarity-game/wiki/Главная) · [Обсуждения](https://github.com/alexxnep/polarity-game/discussions) · [Сообщить об ошибке](https://github.com/alexxnep/polarity-game/issues/new/choose)
 
-The broader objective is to explore how complex theoretical ideas can be translated into interactive models without reducing them to simple definitions or isolated educational examples. Different theoretical perspectives may highlight different dimensions of the same political situation, encouraging comparison, interpretation, and critical thinking.
+### Что это
 
-Polarity should not be understood as an empirically validated representation of the real world or as a predictive instrument. Its mechanics, parameters, and scenarios are designed abstractions. The academic dimension of the project is an ongoing development direction rather than a claim that the current game constitutes a complete academic research model.
+Игрок управляет государством как коллективной волей руководства, а не отдельным человеком. Приказы, ноты, заявления и инструкции послам пишутся текстом; канцелярия показывает, как она их поняла, а ход разрешается в мире, где государства, союзы, рынки, медиа и собственное общество действуют из своих интересов и при неполном знании.
 
-The project is still evolving. Its current version is a playable foundation, not a finished academic platform. Further development will involve refining the simulation, expanding the theoretical framework, improving the connection between game mechanics and academic concepts, and making the underlying assumptions more transparent.
+Игру держат два слоя. **Реестр** — территории, экономика, армии, договоры, парламенты, влияние, легитимность — это обычный детерминированный код и единственный источник истины. **Языковая модель**, если её подключить, толкует приказы и говорит за других акторов, но только предлагает изменения: движок проверяет их по времени, ресурсам, ёмкости аппарата и правилам институтов. Фраза «захватываем Францию» запускает кампанию, исход которой считается, а не сочиняется.
 
-----------
+Мир сопротивляется по четырём осям: время (реформы и ратификации занимают ходы), ёмкость аппарата (одновременно ведётся лишь несколько крупных дел), неопределённость (войны, голосования и выборы вероятностны) и неполное знание (донесения запаздывают, искажаются, бывают ложными).
 
-### Splash
-![Splash](assets/screenshots/01-splash-en.png)
+- 7 великих и 13 региональных держав со своими курсами и целями; за любую другую страну можно играть без курса.
+- Стилизованный атлас: 1351 регион, режимы отношений, влияния, союзов, торговли, ресурсов, народов и миграции, религий, военной обстановки и очагов.
+- Внутренняя политика: парламенты, законы, бюджет, меры безопасности, национальные движения; оборона, война, ядерная политика.
+- Генассамблея и Совет Безопасности ООН, Совет ЕС, Североатлантический совет, советы СНГ и ШОС, нормы и конвенции; собственные договоры и союзы.
+- Технологический фронтир до 2040 года (рубежи после 2024-го — прогноз).
+- **Аналитическая игра** — та же партия, прочитанная через политологию, МО и социологию: типы режимов, эффективное число партий, полярность, хрестоматия понятий, школ и сюжетов.
+- На горизонте 2040 года — «суд истории», после которого можно остаться в мире.
 
-### Course
-![Course](assets/screenshots/03-course-en.png)
+### Как играть
 
-### Religions
-![Religions](assets/screenshots/05-religions-en.png)
+**Онлайн:** [браузерная версия](https://alexxnep.github.io/polarity-game/), лучше на компьютере с экраном от 1440×900.
 
-### NATO-council
-![NATO-council](assets/screenshots/06-nato-council-en.png)
+**Без сети:** скачайте `index.html` из [последнего релиза](https://github.com/alexxnep/polarity-game/releases/latest) или из репозитория и откройте с диска. Данные, карта, библиотеки и шрифты внутри файла; сетевых запросов нет, пока не подключена модель.
 
-### "Optics" mode — an anthology
-![Optic-mode](assets/screenshots/07-analytic-reader-en.png)
+**Языковая модель** (необязательно, но желательно). Без модели работают карта, листы и цикл хода, многие действия из листов приходят с готовым толкованием. Свободный текст приказов, прямая линия и голос мира требуют модели. *Настройки → Модель*: адрес любого OpenAI-совместимого API, имя модели и ключ — OpenRouter, DeepSeek, OpenAI или локальные LM Studio и Ollama. Подробно: [Вики → Подключение модели](https://github.com/alexxnep/polarity-game/wiki/Подключение-модели).
 
-**Ру-версия**
+### Сохранения, ключи и приватность
 
-_«Полярность» — браузерная геополитическая гранд-стратегия и политический симулятор. Игровая модель начинается 1 января 1999 года и рассчитана на исторический горизонт до 2040 года. Игрок управляет государством, принимает внутриполитические и экономические решения, выстраивает дипломатические отношения и действует в меняющейся международной системе._
+Сохранения и настройки хранятся в локальном хранилище браузера, не синхронизируются между браузерами и устройствами и пропадают при очистке данных сайта. Важные партии выгружайте в файл через окно «Сохранения».
 
-_В игре представлены карта мира, государства и регионы, политические институты, экономика, дипломатия, международные организации, военная безопасность, технологическое развитие и события. Отдельный режим «Оптика» (академическая оптика) предлагает рассматривать игровые ситуации через понятия и теории политологии, международных отношений, социологии и прочих смежных гуманитарных наук._
+Введённый ключ хранится там же и передаётся только выбранному провайдеру вместе с запросами игры; действуют условия этого провайдера. В сборке 1.2 ключ попадает и в выгруженный файл сохранения — очистите его перед тем, как делиться сохранением. Не публикуйте ключи в Issues, обсуждениях и на скриншотах. Подробнее — [SECURITY.md](SECURITY.md).
 
-_Это авторский политический симулятор, а не прогноз и не инструмент принятия реальных государственных решений. Игровые параметры и сценарные допущения являются частью модели._
+### Состояние
 
-_Игровые сохранения и настройки хранятся локально в браузере пользователя. Они не синхронизируются автоматически между устройствами и браузерами. Очистка данных сайта или браузера может привести к потере локальных сохранений._
+Текущая сборка — **1.2** (декабрь 2026). Партия проходится до 2040 года, местами сборка ещё сырая; известные проблемы и планы — в [Issues](https://github.com/alexxnep/polarity-game/issues), изменения по версиям — в [CHANGELOG.md](CHANGELOG.md), контрольная сумма — в [SHA256SUMS.txt](SHA256SUMS.txt). В репозитории публикуются сборка и документация, исходный код и инструменты сборки не входят.
 
-_В игре предусмотрена возможность подключения внешних ИИ-провайдеров. Для такой функции может потребоваться собственный API-ключ пользователя и доступ к соответствующему сервису. Не публикуйте API-ключи в Issues, обсуждениях, скриншотах или иных открытых материалах. Ключ, введённый в игру, сохраняется в локальном хранилище браузера; при использовании провайдера запросы и ключ передаются выбранному API-сервису. Условия обработки данных определяются этим сервисом._
+### О замысле
 
-_Текущая опубликованная сборка: 1.2 (карта будущих исправлений/обновлений уже есть. 1.2 - это на самом деле еще сырая в некоторых аспектах версия, но уже можно прогнать игру)._
+«Полярность» — ещё и попытка перевести теорию в среду, внутри которой можно действовать. Режимы обоснования Болтански и Тевено, воображаемые сообщества Андерсона, акторы-сети Латура, раздел чувственного Рансьера включены в игру только там, где меняют расчёт: приём довода, цену нарушенного публичного обещания, медленный дрейф национального нарратива. Аналитическая игра позволяет прочитать одну и ту же ситуацию через конкурирующие рамки.
 
-_Исходный код и инструменты сборки в этот репозиторий намеренно не включены._
+Это сконструированная модель, а не прогноз и не инструмент принятия решений. Параметры и сценарные допущения — часть замысла; цифры, помеченные в игре как оценки, открыты для уточнения — см. [Вики → Исторические данные и точность](https://github.com/alexxnep/polarity-game/wiki/Исторические-данные-и-точность).
 
-_Для сообщений об ошибках и предложений используйте раздел Issues этого репозитория. Не прикладывайте к сообщениям API-ключи, персональные данные или приватные игровые сохранения._
+### Обратная связь
 
-_Условия использования оригинальных материалов «Полярности» изложены в [`RIGHTS.md`](./RIGHTS.md). Сторонние компоненты регулируются собственными лицензиями, перечисленными в [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)._
+Ошибки, неточности данных и перевода — в [Issues](https://github.com/alexxnep/polarity-game/issues/new/choose); идеи, вопросы, отчёты о партиях и разговоры о теории — в [Discussions](https://github.com/alexxnep/polarity-game/discussions); уязвимости — приватно, по [SECURITY.md](SECURITY.md). Перед публикацией загляните в [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Права
+
+Оригинальные материалы «Полярности» не распространяются по открытой лицензии: личная игра разрешена, остальное — по согласованию, см. [RIGHTS.md](RIGHTS.md). Сторонние компоненты — на своих условиях: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
