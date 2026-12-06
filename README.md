@@ -36,6 +36,22 @@ The terms of use for the original materials of "Polarity" are set out in [`RIGHT
 
 ----------
 
+Hmm, some more important thoughts...
+
+Polarity is being developed not only as a geopolitical strategy game, but also as an experimental interactive environment for exploring political processes through the concepts and analytical frameworks of the social sciences.
+
+A central idea behind the project is to connect abstract theoretical concepts with concrete simulated situations. The game provides an environment in which users can make political and economic decisions, observe their consequences within the model, and examine the resulting situations through different analytical perspectives.
+
+The **"Optics"** mode is a key part of this approach. It is designed to introduce concepts and theoretical approaches from political science, international relations, sociology, political economy, and related disciplines as tools for interpreting the events and processes represented in the game.
+
+The broader objective is to explore how complex theoretical ideas can be translated into interactive models without reducing them to simple definitions or isolated educational examples. Different theoretical perspectives may highlight different dimensions of the same political situation, encouraging comparison, interpretation, and critical thinking.
+
+Polarity should not be understood as an empirically validated representation of the real world or as a predictive instrument. Its mechanics, parameters, and scenarios are designed abstractions. The academic dimension of the project is an ongoing development direction rather than a claim that the current game constitutes a complete academic research model.
+
+The project is still evolving. Its current version is a playable foundation, not a finished academic platform. Further development will involve refining the simulation, expanding the theoretical framework, improving the connection between game mechanics and academic concepts, and making the underlying assumptions more transparent.
+
+----------
+
 **Ру-версия**
 
 _«Полярность» — браузерная геополитическая гранд-стратегия и политический симулятор. Игровая модель начинается 1 января 1999 года и рассчитана на исторический горизонт до 2040 года. Игрок управляет государством, принимает внутриполитические и экономические решения, выстраивает дипломатические отношения и действует в меняющейся международной системе._
