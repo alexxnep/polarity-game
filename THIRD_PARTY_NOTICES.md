@@ -1,26 +1,31 @@
-# Third-Party Components and Data
+# Third-Party Components and Data · Сторонние компоненты и данные
 
-The standalone `index.html` build embeds the third-party libraries, fonts, and data listed below. They are not original work of the Polarity project and are distributed under their own terms, which [`RIGHTS.md`](RIGHTS.md) does not change.
+The standalone `index.html` build embeds the third-party libraries, fonts and data listed below. They are not original work of the Polarity project and are distributed under their own terms, which [`RIGHTS.md`](RIGHTS.md) does not change.
 
-| Component | Version | Copyright | Licence |
-|---|---:|---|---|
+Автономная сборка `index.html` содержит перечисленные ниже сторонние библиотеки, шрифты и данные. Они не являются оригинальной разработкой «Полярности» и распространяются на собственных условиях, которые [`RIGHTS.md`](RIGHTS.md) не меняет.
+
+| Component · Компонент | Version · Версия | Copyright · Правообладатель | Licence · Лицензия |
+|---|---|---|---|
 | [D3.js](https://github.com/d3/d3) | 7.9.0 | © 2010–2023 Mike Bostock | ISC |
 | [topojson-client](https://github.com/topojson/topojson-client) | 3.1.0 | © 2012–2019 Michael Bostock | ISC |
 | [flag-icons](https://github.com/lipis/flag-icons) | — | © 2013 Panayiotis Lipiridis | MIT |
-| [Cormorant Garamond](https://fontsource.org/fonts/cormorant-garamond) | — | The Cormorant Project Authors | SIL OFL 1.1 |
-| [PT Serif](https://fontsource.org/fonts/pt-serif) | — | ParaType | SIL OFL 1.1 |
-| [IBM Plex Sans](https://fontsource.org/fonts/ibm-plex-sans) | — | IBM Corp. | SIL OFL 1.1 |
-| [IBM Plex Mono](https://fontsource.org/fonts/ibm-plex-mono) | — | IBM Corp. | SIL OFL 1.1 |
+| [Cormorant Garamond](https://fontsource.org/fonts/cormorant-garamond) | — | © The Cormorant Project Authors | SIL OFL 1.1 |
+| [PT Serif](https://fontsource.org/fonts/pt-serif) | — | © ParaType | SIL OFL 1.1 |
+| [IBM Plex Sans](https://fontsource.org/fonts/ibm-plex-sans) | — | © IBM Corp. | SIL OFL 1.1 |
+| [IBM Plex Mono](https://fontsource.org/fonts/ibm-plex-mono) | — | © IBM Corp. | SIL OFL 1.1 |
 | [Natural Earth](https://www.naturalearthdata.com/) | 50m | Natural Earth | Public domain |
-| [GeoNames](https://www.geonames.org/) | — | GeoNames | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [GeoNames](https://www.geonames.org/) | — | GeoNames | CC BY 4.0 |
 
-## Data attribution
+## Data attribution · Указание источников данных
 
-* **Natural Earth.** Country borders, admin-1 regions, rivers, lakes, and railways are derived from Natural Earth data (public domain) and edited by the Polarity project to reflect borders as of 1 January 1999. *Made with Natural Earth.*
-* **GeoNames.** City names and coordinates are derived from the [GeoNames geographical database](https://www.geonames.org/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data was selected and modified for the game.
-* **flag-icons.** Flag artwork is based on [flag-icons](https://github.com/lipis/flag-icons), with changes to reflect flags in use in 1999.
+- **Natural Earth.** Country borders, admin-1 regions, rivers, lakes and railways are derived from Natural Earth data (public domain), edited by the Polarity project to reflect borders as of 1 January 1999. *Made with Natural Earth.*
+  Границы, регионы первого уровня, реки, озёра и железные дороги построены по данным Natural Earth (общественное достояние) и отредактированы под границы на 1 января 1999 года.
+- **GeoNames.** City names and coordinates are derived from the GeoNames geographical database ([geonames.org](https://www.geonames.org/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data was selected and modified for the game.
+  Названия и координаты городов взяты из базы GeoNames по лицензии CC BY 4.0, отобраны и изменены для игры.
+- **flag-icons.** Flag artwork is based on flag-icons, with changes to reflect flags in use in 1999.
+  Флаги основаны на flag-icons с изменениями под флаги 1999 года.
 
-## Licence texts
+## Licence texts · Тексты лицензий
 
 ### ISC — D3.js
 
@@ -84,10 +89,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### SIL Open Font Licence 1.1 — fonts
+### SIL Open Font License 1.1 — fonts
 
-The fonts are embedded as part of the software, not sold or distributed as standalone fonts. See the [full licence text](https://openfontlicense.org/).
+The fonts are embedded as part of the software, not sold or distributed as standalone fonts. Full licence text: <https://openfontlicense.org/>.
+Шрифты встроены в программу и не распространяются как самостоятельный продукт. Полный текст лицензии: <https://openfontlicense.org/>.
 
-## Scope
+## Scope · Объём уведомления
 
-This list is based on the build project and the identifiers embedded in the build. It is not a full audit of every asset. Before redistribution or commercial use, the included data, map materials, flags, and images should be reviewed again, and licence files checked against the exact package versions used.
+This list is based on the build project and the identifiers embedded in the build. It is not a full audit of every asset. Before any redistribution or commercial use, the included data, map materials, flags and images should be reviewed again, and licence files checked against the exact package versions used.
+
+Перечень составлен по сборочному проекту и встроенным идентификаторам и не заменяет полной инвентаризации. Перед повторным распространением или коммерческим использованием стоит заново проверить данные, картографические материалы, флаги и изображения и сверить файлы лицензий с точными версиями пакетов.

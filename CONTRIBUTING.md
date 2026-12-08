@@ -1,30 +1,47 @@
-# Contributing
+# Contributing to Polarity · Как помочь проекту
 
-Polarity is developed by its author; the source code is not public and pull requests are not accepted. Careful play and precise reports are the most useful contributions.
+Polarity is developed by its author; the source code is not public and pull requests are not accepted. What helps most is careful play and precise reports.
 
-## Where to post
+«Полярность» разрабатывает автор; исходный код закрыт, pull requests не принимаются. Больше всего проекту помогают внимательные партии и точные сообщения.
 
-- **Something is broken, frozen, or visibly wrong:** [open an issue](https://github.com/alexxnep/polarity-game/issues/new/choose).
-- **A wrong date, figure, border, treaty member, or name:** open an issue and include a source.
-- **A question about how something works:** ask in [Q&A](https://github.com/alexxnep/polarity-game/discussions/categories/q-a) or check the [Wiki](https://github.com/alexxnep/polarity-game/wiki).
-- **An idea, a balance concern, or a missing mechanic:** start in [Ideas](https://github.com/alexxnep/polarity-game/discussions/categories/ideas). Ideas are discussed before they become issues.
-- **A story from a campaign:** share it in [After-action reports](https://github.com/alexxnep/polarity-game/discussions/categories/after-action-reports).
-- **A security vulnerability:** report it privately as described in [SECURITY.md](SECURITY.md).
+## Where to post · Куда писать
 
-## A useful issue report
+| You have… · У вас… | Go to · Куда |
+|---|---|
+| Something in the game is broken or behaves incorrectly, including text, mechanics, balance, model or interface problems | [Issues → Bug report](https://github.com/alexxnep/polarity-game/issues/new?template=bug-report.yml) |
+| A historical date, figure, border, treaty member or name appears incorrect | [Issues → Data correction](https://github.com/alexxnep/polarity-game/issues/new?template=data-correction.yml) |
+| An idea, a mechanic you miss, a balance complaint | [Discussions → Ideas](https://github.com/alexxnep/polarity-game/discussions/categories/ideas) first |
+| A question about how something works | [Discussions → Q&A](https://github.com/alexxnep/polarity-game/discussions/categories/q-a), or the [Wiki](https://github.com/alexxnep/polarity-game/wiki) |
+| A story of your game | [Discussions → After-action reports](https://github.com/alexxnep/polarity-game/discussions/categories/after-action-reports) |
+| A vulnerability | Privately, see [SECURITY.md](SECURITY.md) |
 
-1. Include the build version and browser.
-2. Describe the steps in order, and include the text of an order if it is relevant.
-3. Explain what you expected and what actually happened.
-4. Attach a screenshot if it helps.
-5. For a data correction, cite a reliable source with a link or page number.
+Ideas start in Discussions because they need conversation before they become work. When an idea is accepted, it is moved into an issue with the `accepted` label.
 
-Search existing issues first. If your issue has already been reported, add a reaction and any new details there instead of opening a duplicate.
+Идеи начинаются в Discussions: их сначала обсуждают, потом превращают в задачу. Принятая идея переносится в Issue с меткой `accepted`.
 
-## Before attaching anything
+## A good report · Хорошее сообщение
 
-- Never post API keys, even revoked ones; crop them out of screenshots.
-- Build 1.2 save files include model settings and the API key. Clear the key in **Settings → Model** and save again before sharing a save file.
-- Do not include personal data about yourself or others.
+1. **One problem per issue.** Two bugs in one report get lost.
+2. **Build version and mode.** The version is on the title screen; say whether it was the Classic or Analytical game, which country, which date and turn length.
+3. **Steps.** What you clicked or wrote, in order. If the problem follows a written order, paste the order text.
+4. **Expected and actual.** What should have happened, and what did.
+5. **Evidence.** A screenshot, the browser console (F12 → Console), and, if needed, a save file exported through *Saves*.
+6. **Sources** for data errors: a primary source or a reference work, with a link or page. "I remember it differently" is a starting point, not evidence.
 
-Issues and discussions may be written in English or Russian. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+Search existing issues first. If yours exists, add a 👍 and any new detail instead of opening a duplicate.
+
+## Before you attach anything · Перед тем как прикладывать файлы
+
+- **Never post API keys**, even revoked ones. Crop them out of screenshots.
+- Save files contain the text of your orders and, in build 1.2, your model settings including the API key. Clear the key in *Settings → Model* and save again before exporting a file you want to share.
+- No personal data about yourself or others.
+
+## Language · Язык
+
+Write in English or Russian, whichever is easier. Titles in English help others find the issue, but they are not required.
+
+Пишите по-русски или по-английски. Заголовок на английском облегчает поиск, но не обязателен.
+
+## Conduct · Поведение
+
+Discussions about politics are welcome; this is a political game. Arguments are about states, institutions and ideas, not about the people you are talking to. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
