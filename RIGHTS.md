@@ -1,25 +1,23 @@
 # Rights and Terms of Use
 
-© 2026 Polarity. All rights to the project's original materials remain with their respective rights holders.
+© 2026 Polarity. All rights reserved, except as stated below.
 
-Unless expressly stated otherwise, publication of this repository and access to the browser-based version grant users permission to view and run the game for personal use. They do not, by themselves, grant permission to copy, redistribute, modify, incorporate the project's original materials into other products, use them for commercial purposes, or create derivative projects.
+## What is permitted
 
-Any other form of use requires prior permission from the rights holder.
+You may view this repository, open the browser version, download the standalone build, and run it for personal, non-commercial play. You may publish your own screenshots, videos, streams, and written accounts of your games, provided Polarity is named as the source.
 
-This notice applies to the project's original materials. It does not override or modify the licenses of third-party components, which remain subject to their own terms. A list of these components is provided in `THIRD_PARTY_NOTICES.md`.
+## What requires permission
 
-**Important:** The absence of a separate open-source license does not mean that third-party components are subject to the terms of this notice. Any redistribution must comply with the applicable licenses of those components.
+Unless the rights holder has agreed in writing, Polarity's original materials may not be copied or redistributed beyond the uses above, modified, incorporated into other products, used commercially, or used to create derivative projects. Original materials include the game's code, texts, scenario data, interface design, and compiled build, except for third-party components listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-# Права и условия использования проекта
+## GitHub forks
 
-© 2026. «Полярность». Все права на оригинальные материалы проекта сохраняются за их соответствующими правообладателями.
+GitHub's Terms of Service allow other users to view and fork public repositories within GitHub. A fork does not grant any rights beyond those described here.
 
-Если прямо не указано иное, публикация этого репозитория и доступ к браузерной версии предоставляют пользователю возможность ознакомиться с игрой и запускать её для личного использования. Они сами по себе не предоставляют разрешения копировать, распространять, перерабатывать, включать оригинальные материалы проекта в другие продукты, использовать их в коммерческих целях или создавать производные проекты.
+## Third-party components
 
-Для получения отдельного разрешения на иные способы использования необходимо предварительное согласование с правообладателем.
+Third-party components remain subject to their own licences. This notice does not change those licences, and any redistribution must comply with them.
 
-Это уведомление относится к оригинальным материалам проекта. Оно не отменяет и не изменяет лицензии сторонних компонентов: такие компоненты регулируются собственными условиями. Их перечень приведён в `THIRD_PARTY_NOTICES.md`.
+## Permission requests
 
-(!) Важно: отсутствие отдельной открытой лицензии не означает, что сторонние компоненты переходят под условия этого уведомления. При любом повторном распространении необходимо соблюдать лицензии соответствующих компонентов.
-
-
+For academic use in teaching, translations, publications, or other projects, start a thread in [Discussions](https://github.com/alexxnep/polarity-game/discussions) or contact the rights holder through the GitHub profile.

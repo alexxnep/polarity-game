@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and suggestions
+    url: https://github.com/alexxnep/polarity-game/discussions/categories/ideas
+    about: Proposals start as a conversation before becoming work.
+  - name: Questions and help
+    url: https://github.com/alexxnep/polarity-game/discussions/categories/q-a
+    about: Ask how the game works or check the Wiki.
+  - name: Play reports and theory
+    url: https://github.com/alexxnep/polarity-game/discussions
+    about: Share campaign reports, discuss theory, or talk about realism.
+  - name: Report a security vulnerability
+    url: https://github.com/alexxnep/polarity-game/security/advisories/new
+    about: Report vulnerabilities privately; do not open a public issue.

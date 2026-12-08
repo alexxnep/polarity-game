@@ -1,0 +1,56 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Polarity has a few fixed design rules. An idea fits best when it respects them:
+        - **Nothing decorative.** A mechanic must change what the player calculates or chooses, not only the tone of the text.
+        - **The engine decides, the model proposes.** Outcomes are computed from the registry; the language model interprets and narrates.
+        - **The world resists** through time, state capacity, uncertainty and incomplete knowledge.
+        - **Smaller than Paradox.** Depth comes from how the world reacts, not from more buttons.
+
+        В «Полярности» есть несколько твёрдых правил: ничего декоративного (механика меняет расчёт или выбор игрока), движок решает — модель предлагает, мир сопротивляется (время, ёмкость, неопределённость, неполное знание), масштаб меньше Paradox.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area · Раздел"
+      options:
+        - "Simulation and game systems · Симуляция и игровые системы"
+        - "History, geography and data · История, география и данные"
+        - "Model and chancellery · Модель и канцелярия"
+        - "Interface and accessibility · Интерфейс и доступность"
+        - "Analytical game and theory · Аналитическая игра и теория"
+        - "Scenarios and campaign scope · Сценарии и рамки кампании"
+        - "Other · Другое"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is missing or unsatisfying now? · Чего не хватает сейчас?"
+      description: "Describe the situation in a game where you felt it. Опишите ситуацию в партии, где это почувствовалось."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Your proposal · Предложение"
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision
+    attributes:
+      label: "What decision would it give the player? · Какой выбор это даст игроку?"
+      description: "What would the player weigh differently? What could go wrong for them? Что игрок будет взвешивать иначе? Чем рискует?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: "Real-world grounding or references · Опора в реальности или литературе"
+      description: "Optional: historical cases, theory, other games. Необязательно: исторические примеры, теория, другие игры."
