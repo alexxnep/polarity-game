@@ -1,17 +1,33 @@
-## Third-Party Components and License Notices / Сторонние компоненты и уведомления о лицензиях
+# Third-Party Components and Data · Сторонние компоненты и данные
 
-The standalone `index.html` build includes embedded third-party libraries and font files. The components listed below are not original work created for the Polarity project.
+The standalone `index.html` build embeds the third-party libraries, fonts and data listed below. They are not original work of the Polarity project and are distributed under their own terms, which [`RIGHTS.md`](RIGHTS.md) does not change.
 
-## D3.js 7.9.0
+Автономная сборка `index.html` содержит перечисленные ниже сторонние библиотеки, шрифты и данные. Они не являются оригинальной разработкой «Полярности» и распространяются на собственных условиях, которые [`RIGHTS.md`](RIGHTS.md) не меняет.
 
-- Project / Проект: https://github.com/d3/d3
-- Website / Сайт: https://d3js.org
-- Copyright / Авторские права: Copyright 2010–2023 Mike Bostock.
-- License / Лицензия: ISC.
+| Component · Компонент | Version · Версия | Copyright · Правообладатель | Licence · Лицензия |
+|---|---|---|---|
+| [D3.js](https://github.com/d3/d3) | 7.9.0 | © 2010–2023 Mike Bostock | ISC |
+| [topojson-client](https://github.com/topojson/topojson-client) | 3.1.0 | © 2012–2019 Michael Bostock | ISC |
+| [flag-icons](https://github.com/lipis/flag-icons) | — | © 2013 Panayiotis Lipiridis | MIT |
+| [Cormorant Garamond](https://fontsource.org/fonts/cormorant-garamond) | — | © The Cormorant Project Authors | SIL OFL 1.1 |
+| [PT Serif](https://fontsource.org/fonts/pt-serif) | — | © ParaType | SIL OFL 1.1 |
+| [IBM Plex Sans](https://fontsource.org/fonts/ibm-plex-sans) | — | © IBM Corp. | SIL OFL 1.1 |
+| [IBM Plex Mono](https://fontsource.org/fonts/ibm-plex-mono) | — | © IBM Corp. | SIL OFL 1.1 |
+| [Natural Earth](https://www.naturalearthdata.com/) | 50m | Natural Earth | Public domain |
+| [GeoNames](https://www.geonames.org/) | — | GeoNames | CC BY 4.0 |
 
-Автономная сборка `index.html` содержит встроенные сторонние библиотеки и файлы шрифтов. Указанные ниже компоненты не являются оригинальной разработкой проекта «Полярность».
+## Data attribution · Указание источников данных
 
-License text / Текст лицензии:
+- **Natural Earth.** Country borders, admin-1 regions, rivers, lakes and railways are derived from Natural Earth data (public domain), edited by the Polarity project to reflect borders as of 1 January 1999. *Made with Natural Earth.*
+  Границы, регионы первого уровня, реки, озёра и железные дороги построены по данным Natural Earth (общественное достояние) и отредактированы под границы на 1 января 1999 года.
+- **GeoNames.** City names and coordinates are derived from the GeoNames geographical database ([geonames.org](https://www.geonames.org/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data was selected and modified for the game.
+  Названия и координаты городов взяты из базы GeoNames по лицензии CC BY 4.0, отобраны и изменены для игры.
+- **flag-icons.** Flag artwork is based on flag-icons, with changes to reflect flags in use in 1999.
+  Флаги основаны на flag-icons с изменениями под флаги 1999 года.
+
+## Licence texts · Тексты лицензий
+
+### ISC — D3.js
 
 ```text
 Copyright 2010-2023 Mike Bostock
@@ -29,13 +45,7 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## topojson-client 3.1.0
-
-- Project / Проект: https://github.com/topojson/topojson-client
-- Copyright / Авторские права: Copyright 2012–2019 Michael Bostock.
-- License / Лицензия: ISC.
-
-License text / Текст лицензии:
+### ISC — topojson-client
 
 ```text
 Copyright 2012-2019 Michael Bostock
@@ -53,35 +63,39 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## Embedded Fonts / Встроенные шрифты
+### MIT — flag-icons
 
-The build includes font files from the following families:
+```text
+The MIT License (MIT)
 
-- Cormorant Garamond — Copyright The Cormorant Project Authors; SIL Open Font License 1.1.
-- IBM Plex Mono — Copyright IBM Corp.; SIL Open Font License 1.1.
-- IBM Plex Sans — Copyright IBM Corp.; SIL Open Font License 1.1.
-- PT Serif — Copyright ParaType; SIL Open Font License 1.1.
+Copyright (c) 2013 Panayiotis Lipiridis
 
-В сборку встроены файлы следующих семейств:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-- Cormorant Garamond — авторские права The Cormorant Project Authors; SIL Open Font License 1.1.
-- IBM Plex Mono — авторские права IBM Corp.; SIL Open Font License 1.1.
-- IBM Plex Sans — авторские права IBM Corp.; SIL Open Font License 1.1.
-- PT Serif — авторские права ParaType; SIL Open Font License 1.1.
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
 
-The fonts are distributed as part of the software product, not as standalone products. They are subject to the SIL Open Font License 1.1: https://openfontlicense.org/ и https://scripts.sil.org/OFL.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
 
-Шрифты распространяются в составе программного продукта, а не как самостоятельный товар. Для шрифтов действует SIL Open Font License 1.1: https://openfontlicense.org/ и https://scripts.sil.org/OFL.
+### SIL Open Font License 1.1 — fonts
 
-The Fontsource packages used by the build script are / Исходные пакеты Fontsource, использованные сборочным скриптом:
+The fonts are embedded as part of the software, not sold or distributed as standalone fonts. Full licence text: <https://openfontlicense.org/>.
+Шрифты встроены в программу и не распространяются как самостоятельный продукт. Полный текст лицензии: <https://openfontlicense.org/>.
 
-- https://fontsource.org/fonts/cormorant-garamond
-- https://fontsource.org/fonts/ibm-plex-mono
-- https://fontsource.org/fonts/ibm-plex-sans
-- https://fontsource.org/fonts/pt-serif
+## Scope · Объём уведомления
 
-## Scope of This Notice / Объём уведомления
+This list is based on the build project and the identifiers embedded in the build. It is not a full audit of every asset. Before any redistribution or commercial use, the included data, map materials, flags and images should be reviewed again, and licence files checked against the exact package versions used.
 
-The list above is based on embedded identifiers and information available in the build project. It should not be treated as a complete audit of every asset included in the game. Before further redistribution or commercial use of the build, a separate review should be conducted of all included data, map materials, flags, images, and other visual assets. The exact license files should also be checked against the versions of the packages from which the embedded components were obtained.
-
-Список выше сформирован по встроенным идентификаторам и сведениям сборочного проекта. Перед дальнейшим распространением или коммерческим использованием сборки рекомендуется провести отдельную инвентаризацию всех включённых данных, картографических материалов, флагов и иных визуальных элементов, а также сверить точные файлы лицензий с версиями пакетов, из которых они были получены.
+Перечень составлен по сборочному проекту и встроенным идентификаторам и не заменяет полной инвентаризации. Перед повторным распространением или коммерческим использованием стоит заново проверить данные, картографические материалы, флаги и изображения и сверить файлы лицензий с точными версиями пакетов.

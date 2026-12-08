@@ -1,0 +1,31 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Realism in Polarity has two phases. While the historical inertia lasts (1999–2000), the corridor is strict: no anachronisms, nothing improbable without a cause in the registry. After that the world follows the cause-and-effect logic of your game: bold decisions are allowed if the country has the resources, time and reasons; miracles and technologies beyond the frontier are not.
+
+        This category is for arguing about plausibility: was an AI reaction believable, should an action be possible, is a counterfactual within reach. A plain factual error with a source → [open an issue](https://github.com/alexxnep/polarity-game/issues/new/choose).
+
+        Реализм двухфазный: пока действует историческая инерция (1999–2000), коридор строгий; дальше — логика причин и следствий внутри партии. Здесь спорят о правдоподобии: убедительна ли реакция мира, должно ли действие быть возможным. Фактическая ошибка с источником — [через Issue](https://github.com/alexxnep/polarity-game/issues/new/choose).
+
+  - type: input
+    id: context
+    attributes:
+      label: "Country, in-game date, build · Страна, дата, сборка"
+      placeholder: "Russia, autumn 1999, 1.2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: situation
+    attributes:
+      label: "What happened in the game · Что произошло в партии"
+    validations:
+      required: true
+
+  - type: textarea
+    id: argument
+    attributes:
+      label: "Why it is (im)plausible · Почему это (не)правдоподобно"
+    validations:
+      required: true

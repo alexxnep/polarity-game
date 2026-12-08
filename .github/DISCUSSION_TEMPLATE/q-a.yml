@@ -1,0 +1,19 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [Wiki](https://github.com/alexxnep/polarity-game/wiki) and the [FAQ](https://github.com/alexxnep/polarity-game/wiki/FAQ-and-Troubleshooting) first. When someone answers, mark the answer so others can find it.
+        Сначала загляните в [вики](https://github.com/alexxnep/polarity-game/wiki/Главная). Когда вопрос решён — отметьте ответ.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: "Question · Вопрос"
+    validations:
+      required: true
+
+  - type: input
+    id: context
+    attributes:
+      label: "Build, mode, country, in-game date · Сборка, вид игры, страна, дата"
+      placeholder: "1.2, Classic, Turkey, 2004"

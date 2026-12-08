@@ -1,0 +1,32 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For conversations about the theoretical side of Polarity: how a concept is modelled, which framework explains a game situation better, how the Analytical game could be used in teaching, which concepts are missing. For a plain factual error in the reader, [open an issue](https://github.com/alexxnep/polarity-game/issues/new/choose).
+
+        Здесь обсуждается теоретическая сторона игры: как смоделировано понятие, какая рамка лучше объясняет ситуацию в партии, как использовать аналитическую игру в преподавании, каких понятий не хватает. Фактическую ошибку в хрестоматии оформляйте [через Issue](https://github.com/alexxnep/polarity-game/issues/new/choose).
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Kind of thread · Тип темы"
+      options:
+        - "How a concept is modelled · Как смоделировано понятие"
+        - "Reading a game situation through theory · Разбор ситуации из партии"
+        - "Missing concept, school or case · Не хватает понятия, школы, сюжета"
+        - "Teaching with Polarity · Преподавание"
+        - "Methodology: what the model can and cannot claim · Методология"
+    validations:
+      required: true
+
+  - type: textarea
+    id: body
+    attributes:
+      label: "Argument · Рассуждение"
+    validations:
+      required: true
+
+  - type: textarea
+    id: literature
+    attributes:
+      label: "Literature · Литература"

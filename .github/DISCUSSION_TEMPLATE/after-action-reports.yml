@@ -1,0 +1,57 @@
+title: "[AAR] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell the story of a game: what you aimed for, what the world did, where your plans broke. Screenshots of the map, the chronicle and *the judgement of history* are welcome. Crop out API keys.
+        Расскажите о партии: чего добивались, как ответил мир, где сломались планы. Скриншоты карты, летописи и «суда истории» приветствуются.
+
+  - type: input
+    id: setup
+    attributes:
+      label: "Country and course · Держава и курс"
+      placeholder: "Turkey — course ..."
+    validations:
+      required: true
+
+  - type: input
+    id: span
+    attributes:
+      label: "Period played, turn length, build · Период, длина хода, сборка"
+      placeholder: "1999–2016, month then year, 1.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Game mode · Вид игры"
+      options:
+        - "Classic game · Классическая"
+        - "Analytical game · Аналитическая"
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: "Model and usage level · Модель и расход"
+      placeholder: "deepseek-chat via OpenRouter, Standard"
+
+  - type: textarea
+    id: story
+    attributes:
+      label: "The game · Партия"
+    validations:
+      required: true
+
+  - type: textarea
+    id: verdict
+    attributes:
+      label: "Judgement of history, if reached · Суд истории, если дошли"
+
+  - type: textarea
+    id: lessons
+    attributes:
+      label: "What felt right, what felt wrong · Что убедило, что нет"
+      description: "Where did the world react plausibly, and where not? This is the most useful part for development. Где мир реагировал правдоподобно, а где нет — самая полезная часть для разработки."

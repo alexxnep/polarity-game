@@ -1,0 +1,49 @@
+name: "Historical data correction · Исправить исторические данные"
+description: "Report a factual error in historical data, geography, borders, names, or treaty membership."
+title: "[Data] "
+labels: ["data", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a factual correction to the game's historical starting data. For plausibility, balance, or behavior within a campaign, use the general bug report or Discussions instead.
+
+  - type: input
+    id: location
+    attributes:
+      label: Where does the value appear?
+      description: Name the sheet, map layer, country, region, or other relevant location.
+    validations:
+      required: true
+
+  - type: input
+    id: game-date
+    attributes:
+      label: In-game date
+      placeholder: "1 January 1999"
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current value and proposed correction
+      description: Explain what the game shows and what it should show.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Cite a reliable primary or academic source and include a URL or page number.
+    validations:
+      required: true
+
+  - type: input
+    id: build
+    attributes:
+      label: Build version
+      placeholder: "1.2"
+    validations:
+      required: true
