@@ -1,0 +1,20 @@
+# Repository issue labels. Keep report types broad; use status labels for triage.
+
+# Report types
+- {name: bug, color: d73a4a, description: "Something is broken · Ошибка"}
+- {name: data, color: 0e8a16, description: "Historical data, figures, borders, names · Данные"}
+- {name: enhancement, color: a2eeef, description: "Accepted idea or improvement · Улучшение"}
+- {name: documentation, color: 0075ca, description: "README, wiki, changelog · Документация"}
+- {name: accessibility, color: f143ab, description: "Barrier for people with disabilities · Доступность"}
+
+# Workflow status
+- {name: needs-triage, color: ededed, description: "Not reviewed yet · Не разобрано"}
+- {name: needs-info, color: d4c5f9, description: "Waiting for details from the reporter · Нужны подробности"}
+- {name: confirmed, color: c2e0c6, description: "Reproduced or verified · Подтверждено"}
+- {name: accepted, color: 2da44e, description: "Will be done; moved from Discussions · Принято"}
+- {name: planned, color: bfdadc, description: "Scheduled for a specific build · Запланировано"}
+- {name: fixed-next, color: 0b7a3e, description: "Fixed, ships in the next build · Исправлено в следующей сборке"}
+- {name: by-design, color: cfd3d7, description: "Works as intended · Так задумано"}
+- {name: wontfix, color: ffffff, description: "Will not be worked on · Не будет сделано"}
+- {name: duplicate, color: cfd3d7, description: "Already reported · Дубликат"}
+- {name: invalid, color: e4e669, description: "Not a problem with the game · Не относится к игре"}
